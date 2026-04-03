@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Agenda Smart Pro — Automação Inteligente",
+  "version": "14.0.0",
+  "description": "Plataforma profissional de automação com agentes inteligentes e integração n8n para o DuLeads.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://app.duleads.com.br/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Agenda Smart Pro"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://app.duleads.com.br/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
